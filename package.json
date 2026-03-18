@@ -1,0 +1,9 @@
+{
+  "name": "fund-query",
+  "version": "1.0.0",
+  "description": "场外基金查询脚本（Node.js 版）",
+  "main": "scripts/fund_query.js",
+  "dependencies": {
+    "node-fetch": "2.6.1"
+  }
+}
